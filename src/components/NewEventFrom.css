@@ -1,0 +1,40 @@
+.new-event-form label,
+.new-event-form input,
+.new-event-form select {
+    display: block;
+    text-align: left;
+    margin: 10px auto;
+    padding: 10px 30px;
+    box-sizing: border-box;
+    font-size: 1.3rem;
+    font-weight: bold;
+    width: 100%;
+    border-radius: 8px;
+}
+
+.new-event-form input,
+.new-event-form select {
+    border: 3px solid #ccc;
+    padding-right: 30px;
+}
+
+.new-event-form input:focus {
+    outline: none;
+    border: 3px solid dodgerblue;
+}
+
+.new-event-form select:focus {
+    outline: none;
+    border: 3px solid dodgerblue;
+}
+
+.new-event-form .close-btn {
+  background-color: red;
+  margin-top: 20px;
+  margin-bottom: 40px;
+  margin-left: 20px;
+}
+
+.new-event-form .close-btn:hover {
+  background-color: rgb(165, 6, 6);
+}
